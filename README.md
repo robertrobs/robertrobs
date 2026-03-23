@@ -19,7 +19,7 @@
 
 - 🇺🇬 Based in Uganda, building tech that drives real-world impact
 - 💻 **Software Developer at Harbanet Limited** (since 2017)
-- 🔧 Leading the full-stack development of various system software.
+- 🔧 Team member on the full-stack development of UIBFS MIS.
 - 🔄 Passionate about **DevOps, automation, and scalable architectures**
 - 🎓 Mentor and trainer of junior developers in Java, Spring Boot & real-world software engineering
 
